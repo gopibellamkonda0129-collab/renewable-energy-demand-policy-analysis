@@ -1,32 +1,39 @@
-# Renewable Energy Demand & Policy Analysis (OWID)
+# Renewable Energy Demand and Policy Analysis
 
-OWID energy-panel EDA and baseline renewables-share trend analysis for selected countries (1990-2022).
+**Gopi Bellamkonda** · Academic data science portfolio project
 
-## Problem
-Explore renewable energy adoption trends and test a simple baseline forecast using available OWID energy panel data (scoped to defensible claims).
+OWID energy-panel EDA and a transparent baseline analysis of renewables-share trends for selected countries.
+
+## Overview
+
+This project scopes the available energy data to a defensible question, explores renewables and consumption trends from 1990-2022, and fits a simple linear trend model with explicit limitations.
 
 ## Approach
-Scoped conflicting original proposals to the available data, ran EDA for selected countries (World/US/UK/India/China/Germany, 1990-2022), and built a baseline linear trend model for renewables share with explicit limitations.
 
-## Results (from executed run)
-| Model | Target | Train | Test | MAE | RMSE | R2 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Linear Regression (year->renewables share, World) | renewables_share_energy | <=2015 | >2015 | 2.7316 | 2.8886 | -5.5185 |
+- Scoped conflicting original proposals to the available OWID panel data.
+- Analyzed World, US, UK, India, China, and Germany from 1990-2022.
+- Fit a baseline linear trend model for renewables share and reported test-set error honestly.
 
-> Metrics are from the executed notebook run saved in `portfolio/reports/model_metrics.csv`. See the executed notebook for full outputs.
+## Key results
 
-## Repository structure
-- `portfolio/` — reproducible project package
-  - `notebooks/energy_renewables_analysis.ipynb` — source notebook
-  - `notebooks/energy_renewables_analysis.executed.ipynb` — executed notebook with outputs
-  - `reports/` — metrics, summaries, and figures
-  - `docs/` — methodology, results, limitations, references, data dictionary
-  - `README.md` — detailed portfolio documentation
-  - `CONTRIBUTION_STATEMENT.md` — authorship statement
-- `README.md` — this file
-- `LICENSE` — MIT license
+| Model | Target | Train / test | MAE | RMSE | R² |
+|---|---|---|---|---|---|
+| Linear Regression (year → renewables share, World) | renewables_share_energy | ≤2015 / >2015 | 2.7316 | 2.8886 | -5.5185 |
 
-## How to run
+Metrics are reproduced from `portfolio/reports/model_metrics.csv`; full outputs are in the executed notebook.
+
+## Repository layout
+
+- `README.md` — project overview and reproduction steps
+- `.gitignore` — excludes local raw data, notes, and generated files
+- `portfolio/` — complete reproducible project package
+  - `notebooks/` — source and executed notebooks
+  - `docs/` — methodology, results, limitations, and references
+  - `reports/` — metrics, figures, and run summary
+  - `requirements.txt` — pinned analysis dependencies
+
+## Reproduce
+
 ```bash
 pip install -r portfolio/requirements.txt
 cd portfolio/notebooks
@@ -34,11 +41,13 @@ jupyter nbconvert --to notebook --execute energy_renewables_analysis.ipynb --out
 ```
 
 ## Data
-OWID/Global Data on Sustainable Energy (`archive (1)/World Energy Consumption.csv`). Local copy used for execution; source noted in portfolio docs.
 
-## Notes / limitations
-- This is an academic/portfolio project; see `portfolio/docs/limitations.md` for full limitations.
-- Original local working materials were kept locally but are excluded from GitHub to keep the repo clean.
+OWID Global Data on Sustainable Energy. The raw CSV is retained locally and is not present in the current committed tree.
+
+## Notes
+
+The negative test R² shows that the simple linear trend does not generalize to the held-out years; the result is reported as a baseline, not a forecast claim. Original local working materials are preserved outside Git; the committed tree is intentionally limited to documentation and reproducible code.
 
 ## Author
+
 **Gopi Bellamkonda**
