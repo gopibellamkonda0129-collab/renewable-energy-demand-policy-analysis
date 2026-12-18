@@ -7,7 +7,7 @@ Scoped exploratory analysis of OWID/energy-panel data (1990-2022) for selected c
 How have primary energy consumption, renewables share, and electricity carbon intensity evolved, and can a simple baseline forecast world renewables share?
 
 ## Dataset
-- `archive (1)/World Energy Consumption.csv` (22,012 rows, 129 columns)
+- `World Energy Consumption.csv` (22,012 rows, 129 columns). Local copy used during execution; raw data not committed to GitHub.
 - Source noted: Our World in Data / Kaggle energy consumption dataset
 
 ## Results (executed run)
@@ -28,5 +28,5 @@ jupyter nbconvert --to notebook --execute energy_renewables_analysis.ipynb --out
 - OWID panel has missing values by country/year.
 
 ## Authorship / attribution
-- Original folder: `Pavan bro`. Original proposal materials were present in the folder; portfolio code/documentation was prepared by Gopi Bellamkonda.
+- Original proposal materials were present in the local project folder; portfolio code/documentation was prepared by Gopi Bellamkonda.
 - Author: **Gopi Bellamkonda**. See `CONTRIBUTION_STATEMENT.md`.
