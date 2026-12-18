@@ -1,0 +1,2 @@
+Model,Target,Train,Test,MAE,RMSE,R2
+"Linear Regression (year->renewables share, World)",renewables_share_energy,<=2015,>2015,2.7315627838827874,2.888554049899979,-5.518465375570913

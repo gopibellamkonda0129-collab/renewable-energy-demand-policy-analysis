@@ -1,0 +1,24 @@
+{
+  "countries": [
+    "World",
+    "United States",
+    "United Kingdom",
+    "India",
+    "China",
+    "Germany"
+  ],
+  "year_range": [
+    1990,
+    2022
+  ],
+  "world_rows": 33,
+  "forecast_metrics": {
+    "Model": "Linear Regression (year->renewables share, World)",
+    "Target": "renewables_share_energy",
+    "Train": "<=2015",
+    "Test": ">2015",
+    "MAE": 2.7315627838827874,
+    "RMSE": 2.888554049899979,
+    "R2": -5.518465375570913
+  }
+}
